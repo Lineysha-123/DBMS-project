@@ -1,0 +1,19 @@
+# Build output
+out/
+*.class
+
+# Real DB credentials -- only db.properties.example is committed
+config/db.properties
+
+# Runtime logs
+app.log
+app.log.*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS cruft
+.DS_Store
+Thumbs.db
